@@ -1,0 +1,18 @@
+{
+  "name": "com.example.ts3whisperindicator.sdplugin",
+  "version": "1.0.0",
+  "description": "Stream Deck plugin that displays the TeamSpeak 3 local talk/whisper state.",
+  "type": "module",
+  "main": "plugin.js",
+  "private": true,
+  "engines": {
+    "node": ">=20.5.1"
+  },
+  "scripts": {
+    "build": "node --check plugin.js"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^2.1.0",
+    "ws": "^8.19.0"
+  }
+}
