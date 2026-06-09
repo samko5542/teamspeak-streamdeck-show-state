@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.example.ts3whisperindicator",
+  "Name": "TS3 Whisper Indicator",
+  "Version": "1.0.0.0",
+  "Author": "TS3 Whisper Indicator Project",
+  "Description": "Displays the local TeamSpeak 3 talking or whispering state on a Stream Deck key.",
+  "Icon": "images/idle",
+  "Category": "TeamSpeak",
+  "CategoryIcon": "images/talk",
+  "CodePath": "plugin.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.6"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Nodejs": {
+    "Version": "20"
+  },
+  "Actions": [
+    {
+      "UUID": "com.example.ts3whisperindicator.talkstatus",
+      "Name": "TS3 Talk Status",
+      "Tooltip": "Shows whether your local TeamSpeak 3 client is idle, talking normally, or whispering.",
+      "Icon": "images/talk",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/idle",
+          "Title": "",
+          "TitleAlignment": "middle"
+        }
+      ]
+    }
+  ]
+}
