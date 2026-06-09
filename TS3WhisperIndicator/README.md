@@ -58,10 +58,6 @@ TS3WhisperIndicator/
 └── README.md
 ```
 
-## Installation guide
-
-For complete clone/download/build/install instructions, including Windows, WSL, and native Linux notes, see [`install.md`](install.md).
-
 ## Full build and install instructions
 
 ### 1. Build and install the TeamSpeak plugin
